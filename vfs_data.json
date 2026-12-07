@@ -1,0 +1,57 @@
+{
+  "block_size": 16,
+  "total_blocks": 256,
+  "root": {
+    "type": "dir",
+    "name": "/",
+    "created": "2026-12-07 08:24:16",
+    "modified": "2026-12-07 08:24:16",
+    "children": [
+      {
+        "type": "dir",
+        "name": "Dokumen",
+        "created": "2026-11-30 01:13:11",
+        "modified": "2026-11-30 01:13:11",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Tugas",
+            "created": "2026-11-30 01:13:11",
+            "modified": "2026-11-30 01:13:11",
+            "children": [
+              {
+                "type": "file",
+                "name": "sistem_berkas.txt",
+                "created": "2026-11-30 01:13:11",
+                "modified": "2026-11-30 01:14:55",
+                "content": "\n"
+              }
+            ]
+          },
+          {
+            "type": "file",
+            "name": "catatan.txt",
+            "created": "2026-11-30 01:13:11",
+            "modified": "2026-11-30 01:14:45",
+            "content": "HELLO WORLD"
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "Gambar",
+        "created": "2026-11-30 01:13:11",
+        "modified": "2026-11-30 01:13:11",
+        "children": [
+          {
+            "type": "file",
+            "name": "info.txt",
+            "created": "2026-11-30 01:13:11",
+            "modified": "2026-11-30 01:14:18",
+            "content": "RAKA RANDIKA"
+          }
+        ]
+      }
+    ]
+  }
+}
